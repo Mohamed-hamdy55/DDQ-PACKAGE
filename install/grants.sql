@@ -1,0 +1,3 @@
+GRANT EXECUTE ON ddq_engine TO PUBLIC;
+GRANT SELECT, INSERT, UPDATE ON ddq_validation_rules TO PUBLIC;
+GRANT INSERT ON ddq_validation_log TO PUBLIC;

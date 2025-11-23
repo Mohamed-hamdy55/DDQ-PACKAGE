@@ -1,0 +1,2 @@
+INSERT INTO ddq_validation_rules(table_name, column_name, rule_type, rule_expression, error_message, created_by)
+VALUES('EMPLOYEES', 'SALARY', 'RANGE', 'SALARY BETWEEN 1000 AND 50000', 'Salary out of range', USER);
